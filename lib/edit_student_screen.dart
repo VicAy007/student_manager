@@ -1,6 +1,7 @@
 // file: lib/edit_student_screen.dart
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
+
 import 'student_model.dart';
 import 'student_provider.dart';
 
@@ -79,7 +80,10 @@ class _EditStudentScreenState extends State<EditStudentScreen> {
     if (widget.student == null) {
       Provider.of<StudentProvider>(context, listen: false).addStudent(student);
     } else {
-      Provider.of<StudentProvider>(context, listen: false).updateStudent(student);
+      Provider.of<StudentProvider>(
+        context,
+        listen: false,
+      ).updateStudent(student);
     }
     Navigator.pop(context);
   }

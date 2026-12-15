@@ -1,5 +1,4 @@
 // file: lib/student_model.dart
-
 class Student {
   final int? id;
   final String firstName;
