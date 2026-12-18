@@ -1,8 +1,8 @@
 // file: lib/home_screen.dart
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
-import 'package:student_manager/edit_student_screen.dart';
-import 'package:student_manager/student_provider.dart';
+import 'package:student_manager/screens/edit_student_screen.dart';
+import 'package:student_manager/provider/student_provider.dart';
 
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});

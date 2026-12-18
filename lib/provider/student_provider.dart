@@ -1,10 +1,10 @@
 // file: lib/student_provider.dart
-import 'package:material_ui/material_ui.dart';
 import 'package:localstorage/localstorage.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'dart:convert'; // For converting the student data to and from JSON
 
-import 'student_model.dart';
+import '../models/student_model.dart';
 
 class StudentProvider with ChangeNotifier {
   final LocalStorage storage;

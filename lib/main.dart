@@ -1,8 +1,8 @@
-import 'package:material_ui/material_ui.dart';
 import 'package:localstorage/localstorage.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 import 'package:student_manager/screens/home_screen.dart';
-import 'package:student_manager/student_provider.dart';
+import 'package:student_manager/provider/student_provider.dart';
 
 late final ValueNotifier<int> notifier;
 
@@ -15,7 +15,7 @@ Future<void> main() async {
 class MyApp extends StatelessWidget {
   final LocalStorage localStorage;
 
-  const MyApp({Key? key, required this.localStorage}) : super(key: key);
+  const MyApp({super.key, required this.localStorage});
 
   @override
   Widget build(BuildContext context) {
